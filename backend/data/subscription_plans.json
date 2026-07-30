@@ -1,0 +1,38 @@
+[
+  {
+    "plan_id": "plan_basic",
+    "name": "Basic",
+    "price": "₹149/month",
+    "billing_cycle": "monthly",
+    "video_quality": "SD (480p)",
+    "devices_allowed": 1,
+    "features": ["Ad-supported", "Mobile and web streaming", "1 profile"]
+  },
+  {
+    "plan_id": "plan_standard",
+    "name": "Standard",
+    "price": "₹399/month",
+    "billing_cycle": "monthly",
+    "video_quality": "Full HD (1080p)",
+    "devices_allowed": 2,
+    "features": ["Ad-free", "Offline downloads", "Up to 3 profiles", "TV, mobile, and web streaming"]
+  },
+  {
+    "plan_id": "plan_premium",
+    "name": "Premium",
+    "price": "₹649/month",
+    "billing_cycle": "monthly",
+    "video_quality": "4K Ultra HD + HDR",
+    "devices_allowed": 4,
+    "features": ["Ad-free", "Offline downloads", "Up to 5 profiles", "Dolby Atmos audio", "Early access to new releases"]
+  },
+  {
+    "plan_id": "plan_annual_premium",
+    "name": "Premium Annual",
+    "price": "₹6499/year",
+    "billing_cycle": "yearly",
+    "video_quality": "4K Ultra HD + HDR",
+    "devices_allowed": 4,
+    "features": ["All Premium features", "2 months free compared to monthly billing", "Priority customer support"]
+  }
+]

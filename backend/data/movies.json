@@ -1,0 +1,134 @@
+[
+  {
+    "external_id": "mv_0001",
+    "title": "Bhauji Ke Chakkar",
+    "language": "Bhojpuri",
+    "genres": ["Comedy", "Family"],
+    "release_year": 2022,
+    "rating": 7.1,
+    "director": "Ravi Kishan Yadav",
+    "cast": ["Ravi Kishan", "Amrapali Dubey", "Manoj Tiwari"],
+    "description": "A young man's misadventures after accidentally marrying his best friend's sister-in-law spiral into a village-wide comedy of errors."
+  },
+  {
+    "external_id": "mv_0002",
+    "title": "Sasura Bada Paisa Wala Returns",
+    "language": "Bhojpuri",
+    "genres": ["Comedy", "Drama"],
+    "release_year": 2023,
+    "rating": 6.8,
+    "director": "Santosh Mishra",
+    "cast": ["Pawan Singh", "Akshara Singh"],
+    "description": "A hilarious sequel where a wealthy father-in-law tries to marry off his daughter to the funniest yet most unreliable groom in the village."
+  },
+  {
+    "external_id": "mv_0003",
+    "title": "Damaad Ji Zindabad",
+    "language": "Bhojpuri",
+    "genres": ["Comedy"],
+    "release_year": 2021,
+    "rating": 6.5,
+    "director": "Om Prakash Rai",
+    "cast": ["Nirahua", "Aamrapali Dubey"],
+    "description": "A comedy about a son-in-law who accidentally becomes the most popular man in his wife's village, leading to chaos and laughter."
+  },
+  {
+    "external_id": "mv_0004",
+    "title": "Raste Ki Rani",
+    "language": "Bhojpuri",
+    "genres": ["Comedy", "Romance"],
+    "release_year": 2024,
+    "rating": 7.4,
+    "director": "Santosh Mishra",
+    "cast": ["Khesari Lal Yadav", "Kajal Raghwani"],
+    "description": "A truck driver and a runaway bride fall in love on a chaotic, joke-filled road trip across Bihar."
+  },
+  {
+    "external_id": "mv_0005",
+    "title": "Shadow of Midnight",
+    "language": "Hindi",
+    "genres": ["Thriller", "Mystery"],
+    "release_year": 2025,
+    "rating": 8.2,
+    "director": "Neel Kapoor",
+    "cast": ["Vikrant Massey", "Radhika Apte"],
+    "description": "A homicide detective races against time to catch a serial killer who only strikes when the city's power grid fails."
+  },
+  {
+    "external_id": "mv_0006",
+    "title": "The Silent Passenger",
+    "language": "English",
+    "genres": ["Thriller"],
+    "release_year": 2024,
+    "rating": 7.9,
+    "director": "Laura Bennett",
+    "cast": ["Oscar Isaac", "Florence Pugh"],
+    "description": "A woman on a red-eye flight realizes the man in the seat beside her is not who he claims to be, and the plane cannot land until she proves it."
+  },
+  {
+    "external_id": "mv_0007",
+    "title": "Crimson Ledger",
+    "language": "Hindi",
+    "genres": ["Thriller", "Crime"],
+    "release_year": 2026,
+    "rating": 8.0,
+    "director": "Anurag Bose",
+    "cast": ["Manoj Bajpayee", "Tabu"],
+    "description": "A forensic accountant uncovers a decades-old financial conspiracy that powerful people will kill to keep buried."
+  },
+  {
+    "external_id": "mv_0008",
+    "title": "Zero Hour",
+    "language": "English",
+    "genres": ["Thriller", "Action"],
+    "release_year": 2025,
+    "rating": 7.6,
+    "director": "Marcus Webb",
+    "cast": ["John David Washington", "Zendaya"],
+    "description": "An intelligence analyst has 60 minutes to stop a bomb hidden somewhere in the city, with every clue pointing to someone she trusts."
+  },
+  {
+    "external_id": "mv_0009",
+    "title": "Gaon Ke Ghazab Ladka",
+    "language": "Bhojpuri",
+    "genres": ["Comedy", "Drama"],
+    "release_year": 2023,
+    "rating": 6.9,
+    "director": "Rajesh Ranjan",
+    "cast": ["Nirahua", "Anjana Singh"],
+    "description": "A lovable village fool with big-city dreams stumbles into a fortune, and the comedy of what he does with it that follows."
+  },
+  {
+    "external_id": "mv_0010",
+    "title": "Monsoon Melody",
+    "language": "Hindi",
+    "genres": ["Romance", "Drama"],
+    "release_year": 2022,
+    "rating": 7.3,
+    "director": "Meghna Kapoor",
+    "cast": ["Ayushmann Khurrana", "Kriti Sanon"],
+    "description": "Two musicians from rival families fall in love during the monsoon festival season in a small coastal town."
+  },
+  {
+    "external_id": "mv_0011",
+    "title": "The Last Ledger Line",
+    "language": "English",
+    "genres": ["Thriller", "Drama"],
+    "release_year": 2026,
+    "rating": 7.8,
+    "director": "Ines Moreau",
+    "cast": ["Cillian Murphy", "Rooney Mara"],
+    "description": "A whistleblower inside a global bank must expose a hidden fraud before her own colleagues silence her permanently."
+  },
+  {
+    "external_id": "mv_0012",
+    "title": "Bhojpuriya Basanti",
+    "language": "Bhojpuri",
+    "genres": ["Comedy", "Action"],
+    "release_year": 2024,
+    "rating": 7.0,
+    "director": "Om Prakash Rai",
+    "cast": ["Pawan Singh", "Nidhi Jha"],
+    "description": "A quick-witted village girl outsmarts a gang of bumbling goons while juggling two suitors, in this action-comedy crowd-pleaser."
+  }
+]

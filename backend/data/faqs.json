@@ -1,0 +1,52 @@
+[
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to Account Settings > Subscription > Cancel Plan. Your plan remains active until the end of the current billing cycle, after which it will not renew. You can resubscribe at any time.",
+    "category": "billing"
+  },
+  {
+    "question": "How many devices can I stream on at once?",
+    "answer": "This depends on your plan: Basic allows 1 device, Standard allows 2 devices simultaneously, and Premium allows 4 devices simultaneously.",
+    "category": "account"
+  },
+  {
+    "question": "Can I download movies to watch offline?",
+    "answer": "Yes, Standard and Premium subscribers can download titles for offline viewing on up to 5 devices through the mobile app.",
+    "category": "content"
+  },
+  {
+    "question": "How do I change my payment method?",
+    "answer": "Go to Account Settings > Billing > Payment Methods, then add a new card or UPI ID and set it as your default payment method.",
+    "category": "billing"
+  },
+  {
+    "question": "Is there a free trial?",
+    "answer": "New users get a 7-day free trial on the Standard plan. You can cancel anytime during the trial without being charged.",
+    "category": "billing"
+  },
+  {
+    "question": "Why is my video buffering?",
+    "answer": "Buffering is usually caused by a slow internet connection. Try lowering the video quality in Settings > Playback, or switch to a wired connection if possible.",
+    "category": "technical"
+  },
+  {
+    "question": "How do I create a new profile?",
+    "answer": "Go to 'Manage Profiles' from the home screen and select 'Add Profile'. You can create up to 5 profiles per account, including a dedicated Kids profile.",
+    "category": "account"
+  },
+  {
+    "question": "Can I share my account with family?",
+    "answer": "Yes, up to 5 profiles can be added to a single account depending on your plan, and each profile gets personalized recommendations.",
+    "category": "account"
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login screen, enter your registered email, and follow the link sent to you to set a new password.",
+    "category": "account"
+  },
+  {
+    "question": "Does MiniPIX support 4K streaming?",
+    "answer": "4K Ultra HD streaming is available on the Premium plan for supported titles and devices.",
+    "category": "content"
+  }
+]
