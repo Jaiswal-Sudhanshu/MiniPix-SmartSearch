@@ -17,7 +17,7 @@ chromadb==0.5.11
 torch==2.5.1
 transformers==4.45.2
 sentence-transformers==3.1.1
-accelerate==1.0.1
+accelerate==0.34.2
 huggingface_hub==0.25.2
 
 # Database
